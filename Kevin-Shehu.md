@@ -7,3 +7,10 @@ The majority of us agreed to work on a project to design and implement software,
 ***
 
 # Week 2
+
+This week, we agreed on the name BlackHat for our group. We spoke about the frontend and backend languages we'd want to employ, and we decided on Java for the backend and Javascript, CSS and HTML for the frontend.
+Our leader then divided our tasks. My task was to design the application's frontend. I started working on the frontend components approach, which will be enhanced in the coming week.
+
+***
+
+# Week 3
