@@ -1,7 +1,7 @@
 # Flavio Pernoj
 
 ## Week 4
-
+This week me and Klaus reviewed again the database and we did some changes on it. Later we start dealing with user activity diagrams. I was responsible for the admin user activity diagram. So I start my work by creating a handmade sketch of admin activity diagram. After I did the sketch I shared my work in group so the can view and suggest any needed change. Later I did the final edits to the sketch after group member reviews and feedbacks. The next par was sketching it on computer using drawio. I also reviewed my friends work and give feedbacks to them about their work so they can do changes to make they work properly. This week also prepare some front-end design ideas using figma to share with my groupmates so later we can select the best design to continue working on it. 
 
 ## Week 3
 Third week makes us go more deep on our project. Now we are dealing with the database of our project and project requirements. Me and Klaus we are dealing with the database part of project while others are dealing with the requirements and specifications. We start by sharing ideas about database modeling. We did hand made ER diagrams and relational schema discussing together with Klaus. After we share our work to the group members to see and to give their opinion so we can do improvements on it. After sharing we did some changes considering the the efficiency, flexibility and usability for upcoming use of them in back-end to improve our work efficiency in classes and database entities interaction. After all this we did the ER diagram and relational schema designs in computer. Also we discuss and share ideas with the group about project requirements and specifications. 
