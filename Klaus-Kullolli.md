@@ -7,3 +7,7 @@ Will have 3 users interfaces means 3 independent sites: one for the client/user/
 
 # Week 3
 During this week I made some researches about online ordering system to create idea also my work for this week was to find a way we are going to make the DB structure, entities and relation. I discussed with the other about this, presented my initial view. We did some changes and in the end we decided about the schematic view of DB taking in considerate the the efficiency, flexibility and usability for preparation of later on back end classes interacting with the the DB entities. Using hand made schema, scratches I made the ER diagram and the Relational Schema of the DB. I also gave idea about fulfillment of project requirements.      
+
+# Week 4
+During this week I reviewed again the ER models and Relational Schema and made some changes, I looked carefully the users features and from them started the Activity diagrams. First of all I discussed with other members, Kevin and Flavio. We shared idea, created some sketches.After that I created the activity diagram for client/customer, for seller/staff and for admin. I showed to the other members of group and made some changes of diagrams. Also I reviewed and added some changes that I thought would fit better our project.
+
