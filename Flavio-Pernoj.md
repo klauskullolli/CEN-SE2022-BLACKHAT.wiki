@@ -1,5 +1,7 @@
 # Flavio Pernoj
 
+## Week 5
+
 ## Week 4
 This week me and Klaus reviewed again the database and we did some changes on it. Later we start dealing with user activity diagrams. I was responsible for the admin user activity diagram. So I start my work by creating a handmade sketch of admin activity diagram. After I did the sketch I shared my work in group so the can view and suggest any needed change. Later I did the final edits to the sketch after group member reviews and feedbacks. The next par was sketching it on computer using drawio. I also reviewed my friends work and give feedbacks to them about their work so they can do changes to make they work properly. This week also prepare some front-end design ideas using figma to share with my groupmates so later we can select the best design to continue working on it. 
 
