@@ -1,5 +1,8 @@
 # Flavio Pernoj
 
+## Week 4
+
+
 ## Week 3
 Third week makes us go more deep on our project. Now we are dealing with the database of our project and project requirements. Me and Klaus we are dealing with the database part of project while others are dealing with the requirements and specifications. We start by sharing ideas about database modeling. We did hand made ER diagrams and relational schema discussing together with Klaus. After we share our work to the group members to see and to give their opinion so we can do improvements on it. After sharing we did some changes considering the the efficiency, flexibility and usability for upcoming use of them in back-end to improve our work efficiency in classes and database entities interaction. After all this we did the ER diagram and relational schema designs in computer. Also we discuss and share ideas with the group about project requirements and specifications. 
 
