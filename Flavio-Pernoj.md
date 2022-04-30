@@ -1,7 +1,10 @@
 # Flavio Pernoj
 
-## Week 2
+## Week 3
 
+
+## Week 2
+This week we continue discussing more about technologies we are going to use in our project. We also were divided in two groups this week back-end and front-end. In back-end the group members that were assigned are Flavio Pernoj, Klaus Kullolli and Sindi Shima. In front-end are Sildi Ricku, Kevin Shehu, Keidi Sheremeti and Enkli Gjikopulli. We discussed about project logic, work flow and about users features. We decided to deal with 3 user interfaces independent from each other. One user interface is buyer interface client/user/student or simple guest who wants to order food or see what is offered there and product prices. The other interface is the canteen staff interface which will receive orders confirm order when its ready and print bill and close order when taken by client. And the last interface is admin or superuser which responsibilities are to register new staff to deal with inventory and reports from users also feedbacks from buyers.
 
 
 ## Week 1
