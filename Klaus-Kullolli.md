@@ -1,2 +1,6 @@
 # Week 1
 During the first week we make our first meeting with other time mate and decide the team leader which was Sindi. The next discussion point was the project that we are going to evaluate. After some discussions we agreed to make an online ordering system/ site for Our University. We name it BOO (Bereqet Online Ordering). After that we decided about the technologies we are using to make the project. Decided technologies are: for the database we are using MYSQL, for the back end (BE) we are using a Java framework -> Spring Boot,  and for the front end (FE) we decided to use REACT framework. And lastly we created the GitHub repository.   
+
+# Week 2
+During this week we  re-discussed the project technologies and in long term decided who is going to deal with front end and who with back end. I gave ideas about the project logic, flow of work and the users features. I heard Idea of other members and lead into conclusion how the project,  the site will work.
+Will have 3 users interfaces means 3 independent sites: one for the client/user/student or simple guest who wants to order, other site for the seller/staff of Bereqet cafeteria/cantina (those who deal with order preparation) and the last is the administrator/superuser  site (the one that audit the well going of servise in Bereqet system, arrange product and staff).
