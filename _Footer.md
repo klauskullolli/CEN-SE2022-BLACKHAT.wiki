@@ -27,10 +27,10 @@ We decided to implement 3 user interfaces:
 We discussed all together the non functional requirements based on the functional requirements defined in the previous week
 Updated the functional requirements due to new ideas that resulted from the discussion of the group
 Divided the work for the requirements specification document:
-Sindi Shima, Keidi Sheremeti: Sketches and Graphic details
-Klaus Kullolli: Non functional Requirments
-Kevin Shehu,Sildi Ricku: Product Description and User Scenarios
-Flavio Pernoj: Functional Requirements
+* Sindi Shima, Keidi Sheremeti: Sketches and Graphic details
+* Klaus Kullolli: Non functional Requirments
+* Kevin Shehu,Sildi Ricku: Product Description and User Scenarios
+* Flavio Pernoj: Functional Requirements
 
 ## Week 5
 
