@@ -1,1 +1,2 @@
-w1
+## Week 1
+During the first week we made our first meeting with the other teammates and we decided the team leader to be Sindi. The next discussion was about the project that we were going to evaluate and we decided to create an online ordering system for the university canteen. We also agreed that we would research on what technologies to use so the product becomes easy maintainable.
