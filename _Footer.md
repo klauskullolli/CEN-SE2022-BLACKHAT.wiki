@@ -1,6 +1,6 @@
 ## Week 1
 
-This was the week in which the groups were formed and our first meeting took place. The first thing that we discussed was about who was going to be our leader and we all agreed to put Sindi Shima as our leader. We also agrred on making research on what technologies we should use  for the project to be  easy maintainable. Also we decided on what project we will work on. We will create an online ordering system for the university canteen so the students and staff find it easier to order.
+This was the week in which the groups were formed and our first meeting took place. The first thing that we discussed was about who was going to be our leader and we all agreed to put Sindi Shima as our leader. We also agreed on making research on what technologies we should use  for the project to be  easy maintainable. Also we decided on what project we will work on. We will create an online ordering system for the university canteen so the students and staff find it easier to order.
 
 ## Week 2
 
