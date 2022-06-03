@@ -39,12 +39,30 @@ In the this week all the tasks were very clear for us until this point. Keidi an
 
 ## Week 6
 We discussed all as a group about the types of diagrams that we need to draw. 
-Everyone is responsible for learning how to construct and make them easy understandable.Sindi is going to start with the Figma design while Flavio and Keidi are going to make the Use Cases.
+Everyone is responsible for learning how to construct and make them easy understandable.Sindi is going to start with the Figma design while Kevin, Sildi and Keidi are going to make the Use Cases.
 
 
 ## Week 7 
 * Midterm EXAMS
 
+## Week 8 
+After drawing the use cases now it is time for the activity, collaboration and DFD diagrams.
+* Flavio took the responsibility to draw the collaboration diagrams
+* Sindi and Klaus made the Activity Diagrams
+* Keidi made the DFD 
+
+## Week 9
+During this week Klaus decided to update the database schemas
+Sindi worked on the design of the prototype using Figma and updated the previous version 
+Meanwhile Sildi,Keidi,Kevin and Flavio took the responsibility for the sequence and swimlane diagrams
+
+## Week 10 
+This week the group decided to recheck every work done to make sure we have not made any fatal error.
+Klaus reviewed the database schemas and each member of the team had to review the diagrams they have drawn.
+Sindi reviewed the prototype built with Figma and discussed with the group about new additions 
+Meanwhile:
+* Sindi and Sildi are responsible for drawing the class diagrams
+* Kevin, Keidi, Flavio are responsible for state and deployment diagrams
 
 
 
