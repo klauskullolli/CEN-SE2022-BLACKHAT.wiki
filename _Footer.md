@@ -34,7 +34,7 @@ Divided the work for the requirements specification document:
 
 ## Week 5
 
-In the this week all the tasks were very clear for us until this point. Keidi and Kevin are dealing with the project overview. We discussed about the purpose of this project and how to make it as clear as possible for the clients. We specified the scope and we prepared the context of the product. During the meeting we showed off all the work that was done until that point. In additional to our work the DB schema, ER diagram and the Relational schema were created by Klaus.There was also progress with the Requirements Specifications Documents
+In this week all the tasks were very clear for us until this point. Keidi and Kevin are dealing with the project overview. We discussed about the purpose of this project and how to make it as clear as possible for the clients. We specified the scope and we prepared the context of the product. During the meeting we showed off all the work that was done until that point. In additional to our work the DB schema, ER diagram and the Relational schema were created by Klaus.There was also progress with the Requirements Specifications Documents
 
 
 ## Week 6
