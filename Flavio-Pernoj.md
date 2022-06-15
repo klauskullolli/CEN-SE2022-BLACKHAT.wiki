@@ -1,6 +1,22 @@
 # Flavio Pernoj
 
+## Week 10
+This week I kept researching about the Spring boot framework methods and libraries together with Klaus and Sindi so that we can gradually start constructing the backend of the system while also working with the others on state and deployment diagrams. Others took as a task to finish the diagrams that are left to draw together with me and Sindi.
+
+## Week 9
+This week Klaus made a review of the database schemas that he had drawn before and decided to make some changes necessary for the project to have more features while Sindi was also updating the Figma design and the others continued in making the diagrams.
+
+## Week 8
+After the others made the use cases now we divided the Activity, Collaboration and DFD diagrams to each other. I agreed to work on the Collaboration diagrams.
+
+## Week 7
+Midterm Exams
+
+## Week 6
+We discussed this week about the diagrams that we need to draw. We all took as a task to learn them all bit by bit so that we can make no mistakes. Sindi also said that she would start with designing the prototype from the beginning and the others were going to make the use cases.
+
 ## Week 5
+In this week discussion we discussed if the tasks were clear for every member of the group. We clarified the purpose of this project and discussed on how to make it more clear and user friendly to the client. We specified the scope and prepared the context of the product. During the discussion we showed to each other the work done until this point. Klaus also presented to the group the ER and RS schemas of the database that I had built for this week . Other members had done some progress in the requirements specifications.
 
 ## Week 4
 This week me and Klaus reviewed again the database and we did some changes on it. Later we start dealing with user activity diagrams. I was responsible for the admin user activity diagram. So I start my work by creating a handmade sketch of admin activity diagram. After I did the sketch I shared my work in group so the can view and suggest any needed change. Later I did the final edits to the sketch after group member reviews and feedbacks. The next par was sketching it on computer using drawio. I also reviewed my friends work and give feedbacks to them about their work so they can do changes to make they work properly. This week also prepare some front-end design ideas using figma to share with my groupmates so later we can select the best design to continue working on it. 
